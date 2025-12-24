@@ -1,0 +1,674 @@
+{
+  "nightTab": true,
+  "version": "7.3.0",
+  "state": {
+    "layout": {
+      "area": {
+        "header": { "width": 33, "justify": "center" },
+        "bookmark": { "width": 100, "justify": "center" }
+      },
+      "alignment": "center-center",
+      "order": "header-bookmark",
+      "direction": "vertical",
+      "size": 100,
+      "width": 50,
+      "padding": 12,
+      "gutter": 20,
+      "breakpoint": "lg",
+      "scrollbar": "none",
+      "title": "",
+      "favicon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADAAAAAwCAYAAABXAvmHAAADhElEQVRogdWZMW8TSRTH//8xOVkpIgsiZNHcooC1oWETPgDON3C6uwqKa+8C9CiJ6JGBhgLp8g3gG2B3VHjSBN/BKUuFTzjRXppDWbzvinh9ztqOd9fjePPrPH478387M/tm3iMMYFlOYS6PSkDl5IAfBeKAKEBQ6DNzAbgBuJuToHEM1N2mdicdm5OI/mFebYhIGUA5ZTeaItVJnEnsQE845EHkDU8GueMHwXZSRxI5ULq1umlceFQQufXn3vvt2PZxjGzbsTrkawDOROri4/oia3FmQ40zKNl37nUUG+coHgCsObKxVHIq4wxzZ/1Zslc3hVIFkDcqLx55Kv60ePUaDr5+qY8yGulAV/zW1OTFp3yWE0MdWCo5FSq8nLq0+JQXF4vuQbu1G/1jYBPbtmN1FBvT/NKkxPNFVqIbe2ATd8i3GRQPAIW5ky/hKU4toZK9ugli7M6fIcXLV4s8/NqqhQ29JdT91u+bGOX+L79iYeH0JB4dedh59cJE957/r1x3Xe2hfwl1SGNfnKj4UW0pKVyax4Pwh0L37QO4Z2qEaUPhhmU5BYQOdNKfJmdFbxYUAIjixqwVJYXCuwCgbNuxKOd6zjFF2bKcgrqAy6dHLo+KCngh3/4JhKMUeHvWOtKSAyzeXF7ZB2DFfWhYkDJFimDnqiTiYTYgmei7MPZGlnEuvANQILxZi5gEBUnmwNE/0/M3Rd8ubyyvvibE6B3gt0ePh7Y/f/rE5DAQSE0Jgs9Gez1HBNhVSqBnLSQtOUFD+Xm8mbWQtBwDdeVq7QGoxbDPFoR2m9o9uQ+IjMx8ZRUGUkV4ofmeR/WixYNjoI7QAVdrTwJ5NmtRsRHZCRNcvaOEyVkYFpBMBkAf6NUPTqUWb9jOFslNYyNNAaFsf9rTvRTQQG705q2VBrJ7R3Y/fmhc728YOI3mAlnP5IYmPF9kLdo8kF5vt1velSvFv0FmKkcadOTn/T/0u2j70PrAYbulLy8WSTITGQuhbP/V1EPrFSMrNIftVi0LTkQ3bZSxVcqlZaeiyN/PvWZAeAjk4cem3jnbLAbd1PvbpAmACdC+yHqcMmuiQvfU4wThSSDPPjVHL5nBRxJyMhvYAmguHd8V/v0bqmHhIv6jKbFtx+oAZSE2CKYKfCJSA1BPIzwktQP9hM4EhEPgNgEL4P/7hfAg4gmgBfisBNr/hjdpRffzH45rV2n5qVN3AAAAAElFTkSuQmCC",
+      "overscroll": { "active": true, "unblur": true }
+    },
+    "header": {
+      "item": { "justify": "center" },
+      "greeting": {
+        "show": false,
+        "type": "good",
+        "custom": "",
+        "name": "",
+        "size": 100,
+        "newLine": true
+      },
+      "transitional": {
+        "show": false,
+        "type": "time-and-date",
+        "size": 100,
+        "newLine": true
+      },
+      "clock": {
+        "hour": { "show": true, "display": "number" },
+        "minute": { "show": true, "display": "number" },
+        "second": { "show": true, "display": "number" },
+        "separator": { "show": true, "text": "" },
+        "meridiem": { "show": false },
+        "hour24": { "show": true },
+        "size": 200,
+        "newLine": true
+      },
+      "date": {
+        "day": {
+          "show": false,
+          "display": "number",
+          "weekStart": "monday",
+          "length": "long"
+        },
+        "date": { "show": true, "display": "number", "ordinal": true },
+        "month": {
+          "show": true,
+          "display": "word",
+          "length": "long",
+          "ordinal": false
+        },
+        "year": { "show": false, "display": "number" },
+        "separator": { "show": true, "text": "" },
+        "format": "date-month",
+        "size": 128,
+        "newLine": true
+      },
+      "search": {
+        "show": false,
+        "width": { "by": "custom", "size": 50 },
+        "engine": {
+          "selected": "google",
+          "custom": { "name": "", "url": "", "queryName": "" }
+        },
+        "text": { "justify": "left" },
+        "size": 100,
+        "newLine": true,
+        "newTab": false,
+        "string": ""
+      },
+      "order": ["clock", "date"],
+      "edit": false
+    },
+    "bookmark": {
+      "size": 75,
+      "url": { "show": false },
+      "line": { "show": false },
+      "shadow": { "show": true },
+      "hoverScale": { "show": false },
+      "orientation": "bottom",
+      "style": "block",
+      "newTab": false,
+      "edit": false,
+      "add": false,
+      "show": true,
+      "item": {}
+    },
+    "group": {
+      "area": { "justify": "left" },
+      "order": "header-body",
+      "name": { "size": 100 },
+      "toolbar": { "size": 100 },
+      "edit": false,
+      "add": false
+    },
+    "toolbar": {
+      "location": "corner",
+      "position": "top-right",
+      "size": 75,
+      "accent": { "show": false },
+      "add": { "show": true },
+      "edit": { "show": true },
+      "newLine": false
+    },
+    "theme": {
+      "color": {
+        "range": { "primary": { "h": 0, "s": 0 } },
+        "contrast": { "start": 0, "end": 54 },
+        "shades": 14
+      },
+      "accent": {
+        "hsl": { "h": 0, "s": 0, "l": 16 },
+        "rgb": { "r": 41, "g": 41, "b": 41 },
+        "random": { "active": false, "style": "any" },
+        "cycle": { "active": false, "speed": 100, "step": 50 }
+      },
+      "font": {
+        "display": {
+          "name": "Sansita Swashed",
+          "weight": 300,
+          "style": "normal"
+        },
+        "ui": { "name": "", "weight": 400, "style": "normal" }
+      },
+      "background": {
+        "type": "image",
+        "color": {
+          "hsl": { "h": 221, "s": 47, "l": 17 },
+          "rgb": { "r": 23, "g": 36, "b": 64 }
+        },
+        "gradient": {
+          "angle": 160,
+          "start": {
+            "hsl": { "h": 206, "s": 16, "l": 40 },
+            "rgb": { "r": 86, "g": 104, "b": 118 }
+          },
+          "end": {
+            "hsl": { "h": 219, "s": 28, "l": 12 },
+            "rgb": { "r": 22, "g": 28, "b": 39 }
+          }
+        },
+        "image": {
+          "url": "https://raw.githubusercontent.com/MrSago/Dotfiles/master/nightTab/Nier/wallpapers/2.jpg",
+          "blur": 0,
+          "grayscale": 0,
+          "scale": 100,
+          "accent": 25,
+          "opacity": 100,
+          "vignette": { "opacity": 0, "start": 90, "end": 70 }
+        },
+        "video": {
+          "url": "https://github.com/Georg9741/nightTab/raw/refs/heads/main/Backgrounds/elaina-drinking-milk-tea-the-journey-of-elaina-moewalls-com.mp4",
+          "blur": 1,
+          "grayscale": 0,
+          "scale": 100,
+          "accent": 50,
+          "opacity": 100,
+          "vignette": { "opacity": 15, "start": 90, "end": 70 }
+        }
+      },
+      "opacity": { "general": 75 },
+      "layout": {
+        "color": {
+          "by": "custom",
+          "hsl": { "h": 0, "s": 0, "l": 0 },
+          "rgb": { "r": 0, "g": 0, "b": 0 },
+          "blur": 10,
+          "opacity": 30
+        },
+        "divider": { "size": 1 }
+      },
+      "header": {
+        "color": {
+          "by": "theme",
+          "hsl": { "h": 0, "s": 0, "l": 0 },
+          "rgb": { "r": 0, "g": 0, "b": 0 },
+          "opacity": 10
+        },
+        "search": { "opacity": 75 }
+      },
+      "bookmark": {
+        "color": {
+          "by": "theme",
+          "opacity": 10,
+          "hsl": { "h": 0, "s": 0, "l": 0 },
+          "rgb": { "r": 0, "g": 0, "b": 0 }
+        },
+        "item": { "border": 1, "opacity": 75 }
+      },
+      "group": { "toolbar": { "opacity": 75 } },
+      "toolbar": { "opacity": 75 },
+      "style": "light",
+      "radius": 100,
+      "shadow": 75,
+      "shade": { "opacity": 30, "blur": 0 },
+      "custom": {
+        "all": [
+          {
+            "name": "Elaina Drinking Milktea",
+            "color": {
+              "range": { "primary": { "h": 22, "s": 68, "l": 72 } },
+              "contrast": { "start": 0, "end": 80 }
+            },
+            "accent": {
+              "hsl": { "h": 240, "s": 14, "l": 22 },
+              "rgb": { "r": 48, "g": 48, "b": 64 }
+            },
+            "font": {
+              "display": {
+                "name": "Sansita Swashed",
+                "weight": 300,
+                "style": "normal"
+              },
+              "ui": { "name": "", "weight": 400, "style": "normal" }
+            },
+            "background": {
+              "type": "video",
+              "color": {
+                "hsl": { "h": 221, "s": 47, "l": 17 },
+                "rgb": { "r": 23, "g": 36, "b": 64 }
+              },
+              "gradient": {
+                "angle": 160,
+                "start": {
+                  "hsl": { "h": 206, "s": 16, "l": 40 },
+                  "rgb": { "r": 86, "g": 104, "b": 118 }
+                },
+                "end": {
+                  "hsl": { "h": 219, "s": 28, "l": 12 },
+                  "rgb": { "r": 22, "g": 28, "b": 39 }
+                }
+              },
+              "image": {
+                "url": "",
+                "blur": 0,
+                "grayscale": 0,
+                "scale": 100,
+                "accent": 0,
+                "opacity": 100,
+                "vignette": { "opacity": 0, "start": 90, "end": 70 }
+              },
+              "video": {
+                "url": "https://github.com/Georg9741/nightTab/raw/refs/heads/main/Backgrounds/elaina-drinking-milk-tea-the-journey-of-elaina-moewalls-com.mp4",
+                "blur": 1,
+                "grayscale": 0,
+                "scale": 100,
+                "accent": 50,
+                "opacity": 100,
+                "vignette": { "opacity": 15, "start": 90, "end": 70 }
+              }
+            },
+            "radius": 100,
+            "shadow": 50,
+            "style": "light",
+            "shade": { "opacity": 30, "blur": 0 },
+            "opacity": { "general": 100 },
+            "layout": {
+              "color": {
+                "by": "custom",
+                "hsl": { "h": 0, "s": 0, "l": 0 },
+                "rgb": { "r": 0, "g": 0, "b": 0 },
+                "blur": 15,
+                "opacity": 10
+              },
+              "divider": { "size": 1 }
+            },
+            "header": {
+              "color": {
+                "by": "theme",
+                "hsl": { "h": 0, "s": 0, "l": 0 },
+                "rgb": { "r": 0, "g": 0, "b": 0 },
+                "opacity": 10
+              },
+              "search": { "opacity": 35 }
+            },
+            "bookmark": {
+              "color": {
+                "by": "theme",
+                "opacity": 10,
+                "hsl": { "h": 0, "s": 0, "l": 0 },
+                "rgb": { "r": 0, "g": 0, "b": 0 }
+              },
+              "item": { "border": 1, "opacity": 80 }
+            },
+            "group": { "toolbar": { "opacity": 35 } },
+            "toolbar": { "opacity": 80 }
+          },
+          {
+            "name": "Nier",
+            "color": {
+              "range": { "primary": { "h": 0, "s": 0, "l": 47 } },
+              "contrast": { "start": 0, "end": 53 }
+            },
+            "accent": {
+              "hsl": { "h": 0, "s": 0, "l": 16 },
+              "rgb": { "r": 41, "g": 41, "b": 41 }
+            },
+            "font": {
+              "display": {
+                "name": "Sansita Swashed",
+                "weight": 300,
+                "style": "normal"
+              },
+              "ui": { "name": "", "weight": 400, "style": "normal" }
+            },
+            "background": {
+              "type": "image",
+              "color": {
+                "hsl": { "h": 221, "s": 47, "l": 17 },
+                "rgb": { "r": 23, "g": 36, "b": 64 }
+              },
+              "gradient": {
+                "angle": 160,
+                "start": {
+                  "hsl": { "h": 206, "s": 16, "l": 40 },
+                  "rgb": { "r": 86, "g": 104, "b": 118 }
+                },
+                "end": {
+                  "hsl": { "h": 219, "s": 28, "l": 12 },
+                  "rgb": { "r": 22, "g": 28, "b": 39 }
+                }
+              },
+              "image": {
+                "url": "https://raw.githubusercontent.com/MrSago/Dotfiles/master/nightTab/Nier/wallpapers/2.jpg",
+                "blur": 0,
+                "grayscale": 0,
+                "scale": 100,
+                "accent": 0,
+                "opacity": 100,
+                "vignette": { "opacity": 0, "start": 90, "end": 70 }
+              },
+              "video": {
+                "url": "https://github.com/Georg9741/nightTab/raw/refs/heads/main/Backgrounds/elaina-drinking-milk-tea-the-journey-of-elaina-moewalls-com.mp4",
+                "blur": 1,
+                "grayscale": 0,
+                "scale": 100,
+                "accent": 50,
+                "opacity": 100,
+                "vignette": { "opacity": 15, "start": 90, "end": 70 }
+              }
+            },
+            "radius": 100,
+            "shadow": 50,
+            "style": "light",
+            "shade": { "opacity": 30, "blur": 0 },
+            "opacity": { "general": 75 },
+            "layout": {
+              "color": {
+                "by": "custom",
+                "hsl": { "h": 0, "s": 0, "l": 0 },
+                "rgb": { "r": 0, "g": 0, "b": 0 },
+                "blur": 15,
+                "opacity": 10
+              },
+              "divider": { "size": 1 }
+            },
+            "header": {
+              "color": {
+                "by": "theme",
+                "hsl": { "h": 0, "s": 0, "l": 0 },
+                "rgb": { "r": 0, "g": 0, "b": 0 },
+                "opacity": 10
+              },
+              "search": { "opacity": 75 }
+            },
+            "bookmark": {
+              "color": {
+                "by": "theme",
+                "opacity": 10,
+                "hsl": { "h": 0, "s": 0, "l": 0 },
+                "rgb": { "r": 0, "g": 0, "b": 0 }
+              },
+              "item": { "border": 1, "opacity": 75 }
+            },
+            "group": { "toolbar": { "opacity": 75 } },
+            "toolbar": { "opacity": 75 }
+          }
+        ],
+        "edit": true
+      }
+    },
+    "search": false,
+    "modal": false,
+    "menu": true
+  },
+  "bookmark": [
+    {
+      "name": { "text": "Bookmarks", "show": false },
+      "collapse": false,
+      "toolbar": {
+        "size": 100,
+        "openAll": { "show": false },
+        "collapse": { "show": false }
+      },
+      "items": [
+        {
+          "url": "https://github.com/MrSago",
+          "display": {
+            "alignment": "center-center",
+            "direction": "vertical",
+            "order": "visual-name",
+            "rotate": 0,
+            "translate": { "x": 0, "y": 12 },
+            "gutter": 40,
+            "name": { "show": true, "text": "Github", "size": 10 },
+            "visual": {
+              "show": true,
+              "type": "icon",
+              "size": 25,
+              "letter": { "text": "" },
+              "icon": { "name": "github", "prefix": "fab", "label": "GitHub" },
+              "image": { "url": "" },
+              "shadow": { "size": 10 }
+            }
+          },
+          "accent": {
+            "by": "theme",
+            "hsl": { "h": 0, "s": 0, "l": 0 },
+            "rgb": { "r": 0, "g": 0, "b": 0 }
+          },
+          "color": {
+            "by": "theme",
+            "hsl": { "h": 0, "s": 0, "l": 0 },
+            "rgb": { "r": 0, "g": 0, "b": 0 },
+            "opacity": 75
+          },
+          "background": {
+            "show": false,
+            "type": "image",
+            "opacity": 100,
+            "image": { "url": "" },
+            "video": { "url": "" }
+          },
+          "border": 1,
+          "shape": { "wide": false, "tall": false },
+          "timestamp": 1761660596425
+        },
+        {
+          "url": "https://mail.google.com",
+          "display": {
+            "alignment": "center-center",
+            "direction": "vertical",
+            "order": "visual-name",
+            "rotate": 0,
+            "translate": { "x": 0, "y": 12 },
+            "gutter": 40,
+            "name": { "show": true, "text": "Gmail", "size": 10 },
+            "visual": {
+              "show": true,
+              "type": "icon",
+              "size": 25,
+              "letter": { "text": "" },
+              "icon": {
+                "name": "google",
+                "prefix": "fab",
+                "label": "Google Logo"
+              },
+              "image": { "url": "" },
+              "shadow": { "size": 10 }
+            }
+          },
+          "accent": {
+            "by": "theme",
+            "hsl": { "h": 0, "s": 0, "l": 0 },
+            "rgb": { "r": 0, "g": 0, "b": 0 }
+          },
+          "color": {
+            "by": "theme",
+            "hsl": { "h": 0, "s": 0, "l": 0 },
+            "rgb": { "r": 0, "g": 0, "b": 0 },
+            "opacity": 75
+          },
+          "background": {
+            "show": false,
+            "type": "image",
+            "opacity": 100,
+            "image": { "url": "" },
+            "video": { "url": "" }
+          },
+          "border": 1,
+          "shape": { "wide": false, "tall": false },
+          "timestamp": 1761660624833
+        },
+        {
+          "url": "https://chat.deepseek.com",
+          "display": {
+            "alignment": "center-center",
+            "direction": "vertical",
+            "order": "visual-name",
+            "rotate": 0,
+            "translate": { "x": 0, "y": 12 },
+            "gutter": 40,
+            "name": { "show": true, "text": "Deepseek", "size": 10 },
+            "visual": {
+              "show": true,
+              "type": "icon",
+              "size": 25,
+              "letter": { "text": "" },
+              "icon": {
+                "name": "comment-dots",
+                "prefix": "fas",
+                "label": "Comment Dots"
+              },
+              "image": { "url": "" },
+              "shadow": { "size": 10 }
+            }
+          },
+          "accent": {
+            "by": "theme",
+            "hsl": { "h": 0, "s": 0, "l": 0 },
+            "rgb": { "r": 0, "g": 0, "b": 0 }
+          },
+          "color": {
+            "by": "theme",
+            "hsl": { "h": 0, "s": 0, "l": 0 },
+            "rgb": { "r": 0, "g": 0, "b": 0 },
+            "opacity": 75
+          },
+          "background": {
+            "show": false,
+            "type": "image",
+            "opacity": 100,
+            "image": { "url": "" },
+            "video": { "url": "" }
+          },
+          "border": 1,
+          "shape": { "wide": false, "tall": false },
+          "timestamp": 1708590101710
+        },
+        {
+          "url": "https://www.youtube.com",
+          "display": {
+            "alignment": "center-center",
+            "direction": "vertical",
+            "order": "visual-name",
+            "rotate": 0,
+            "translate": { "x": 0, "y": 12 },
+            "gutter": 40,
+            "name": { "show": true, "text": "Youtube", "size": 10 },
+            "visual": {
+              "show": true,
+              "type": "icon",
+              "size": 25,
+              "letter": { "text": "" },
+              "icon": {
+                "name": "youtube",
+                "prefix": "fab",
+                "label": "YouTube"
+              },
+              "image": { "url": "" },
+              "shadow": { "size": 10 }
+            }
+          },
+          "accent": {
+            "by": "theme",
+            "hsl": { "h": 0, "s": 0, "l": 0 },
+            "rgb": { "r": 0, "g": 0, "b": 0 }
+          },
+          "color": {
+            "by": "theme",
+            "hsl": { "h": 0, "s": 0, "l": 0 },
+            "rgb": { "r": 0, "g": 0, "b": 0 },
+            "opacity": 75
+          },
+          "background": {
+            "show": false,
+            "type": "image",
+            "opacity": 100,
+            "image": { "url": "" },
+            "video": { "url": "" }
+          },
+          "border": 1,
+          "shape": { "wide": false, "tall": false },
+          "timestamp": 1730881444943
+        },
+        {
+          "url": "https://www.twitch.tv",
+          "display": {
+            "alignment": "center-center",
+            "direction": "vertical",
+            "order": "visual-name",
+            "rotate": 0,
+            "translate": { "x": 0, "y": 12 },
+            "gutter": 40,
+            "name": { "show": true, "text": "Twitch", "size": 10 },
+            "visual": {
+              "show": true,
+              "type": "icon",
+              "size": 25,
+              "letter": { "text": "" },
+              "icon": { "name": "twitch", "prefix": "fab", "label": "Twitch" },
+              "image": { "url": "" },
+              "shadow": { "size": 10 }
+            }
+          },
+          "accent": {
+            "by": "theme",
+            "hsl": { "h": 0, "s": 0, "l": 0 },
+            "rgb": { "r": 0, "g": 0, "b": 0 }
+          },
+          "color": {
+            "by": "theme",
+            "hsl": { "h": 0, "s": 0, "l": 0 },
+            "rgb": { "r": 0, "g": 0, "b": 0 },
+            "opacity": 75
+          },
+          "background": {
+            "show": false,
+            "type": "image",
+            "opacity": 100,
+            "image": { "url": "" },
+            "video": { "url": "" }
+          },
+          "border": 1,
+          "shape": { "wide": false, "tall": false },
+          "timestamp": 1708590099029
+        },
+        {
+          "url": "https://abobics.azaska.ru",
+          "display": {
+            "alignment": "center-center",
+            "direction": "vertical",
+            "order": "visual-name",
+            "rotate": 0,
+            "translate": { "x": 0, "y": 12 },
+            "gutter": 40,
+            "name": { "show": true, "text": "Azaska", "size": 10 },
+            "visual": {
+              "show": true,
+              "type": "icon",
+              "size": 25,
+              "letter": { "text": "" },
+              "icon": { "name": "church", "prefix": "fas", "label": "Church" },
+              "image": { "url": "" },
+              "shadow": { "size": 10 }
+            }
+          },
+          "accent": {
+            "by": "theme",
+            "hsl": { "h": 0, "s": 0, "l": 0 },
+            "rgb": { "r": 0, "g": 0, "b": 0 }
+          },
+          "color": {
+            "by": "theme",
+            "hsl": { "h": 0, "s": 0, "l": 0 },
+            "rgb": { "r": 0, "g": 0, "b": 0 },
+            "opacity": 75
+          },
+          "background": {
+            "show": false,
+            "type": "image",
+            "opacity": 100,
+            "image": { "url": "" },
+            "video": { "url": "" }
+          },
+          "border": 1,
+          "shape": { "wide": false, "tall": false },
+          "timestamp": 1761660602376
+        }
+      ]
+    }
+  ]
+}
